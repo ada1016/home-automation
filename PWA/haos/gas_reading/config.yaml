@@ -1,0 +1,22 @@
+name: Home Gas Reading
+version: 1.0.0
+slug: home_gas_reading
+description: 家庭網路天然氣度數自報
+arch:
+  - aarch64
+  - amd64
+startup: services
+boot: auto
+ports:
+  8080/tcp: 8080
+ports_description:
+  8080/tcp: Gas reading page (home network)
+webui: http://[HOST]:[PORT:8080]/
+options:
+  gas_user_id: ""
+  gas_phone_zone: ""
+  gas_phone_number: ""
+schema:
+  gas_user_id: password
+  gas_phone_zone: password
+  gas_phone_number: password
